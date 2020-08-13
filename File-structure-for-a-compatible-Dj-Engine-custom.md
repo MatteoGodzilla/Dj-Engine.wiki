@@ -1,5 +1,3 @@
-# File structure for a compatible Dj-Engine custom
-
 Dj-Engine expects that songs will have a specific folder structure for songs.
 For version 1.5 the recommended file sturcture is the following:
 
