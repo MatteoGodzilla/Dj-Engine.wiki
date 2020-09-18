@@ -12,7 +12,11 @@ Root of the song folder
     ↳ red.ogg   (audio stem for red lane)
     ↳ green.ogg (audio stem for green lane)
     ↳ blue.ogg  (audio stem for blue lane)
+    ↳ album1.png  (album art for the first disc) (optional)
+    ↳ album2.png  (album art for the second disc) (optional)
 ```
+
+If album art pngs are not available, the default menu vinyl will be shown instead
 
 In case these files are not found (or converted for a prior version), there is a fallback structure:
 ```
